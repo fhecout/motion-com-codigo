@@ -1,0 +1,28 @@
+{
+  "name": "meu-video-em-codigo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "previa": "remotion studio src/index.ts",
+    "conferir": "tsc --noEmit",
+    "quadros": "node scripts/quadros.mjs",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/three": "0.188.0",
+    "typescript": "7.1.2"
+  }
+}

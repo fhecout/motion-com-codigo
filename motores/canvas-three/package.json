@@ -1,0 +1,14 @@
+{
+  "name": "motor-canvas-three",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "som": "python3 audio/som.py",
+    "video": "node render.mjs video output/mudo.mp4 4"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  }
+}
