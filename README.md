@@ -11,12 +11,25 @@ No Claude, abra Configurações, vá na parte de Skills e envie esse ZIP do jeit
 
 Feito por [@versaonaofinalizada](https://www.instagram.com/versaonaofinalizada/). Se criar alguma coisa, me marca lá.
 
+## Dica: sempre mande um vídeo de referência
+
+O resultado fica muito melhor quando o Claude vê o que você quer. Para testar, use o próprio vídeo que me trouxe até aqui:
+
+1. [Baixe o vídeo de referência](https://github.com/fhecout/motion-com-codigo/raw/main/exemplos/video-de-referencia.mp4) (3 MB).
+2. Anexe na conversa com o Claude, com a skill instalada.
+3. Cole este pedido:
+
+> Use a skill motion-com-codigo. O vídeo em anexo é a minha referência. Analise o ritmo, as passagens, a letra e a câmera, e crie um vídeo de 20 segundos com o mesmo estilo sobre [seu tema]. Antes de animar, me mostre o storyboard.
+
+Para renderizar o vídeo, use o Claude em um lugar em que ele possa rodar código, como o Claude Code.
+
 ## O que vem aqui
 
 - `SKILL.md`: o método, em 5 passos.
 - `motores/remotion-three/`: Remotion, Three.js, React Three Fiber e GLSL, com exemplo de 9,5 s.
 - `motores/canvas-three/`: Canvas 2D e Three.js, com exemplo de 8 s.
 - `referencias/`: presets de curva, câmera e material; transições; som; render; boas práticas.
+- `exemplos/video-de-referencia.mp4`: o vídeo para você usar no primeiro teste.
 - `modelos/`: roteiro e storyboard para preencher.
 
 ## Começar
@@ -43,4 +56,5 @@ Código e textos desta skill: MIT (`LICENSE`). Three.js, React e React Three Fib
 pastas de fontes). **Remotion tem licença própria:** é grátis para pessoas e empresas de até 3 funcionários; acima disso é preciso
 licença paga. Confira em https://www.remotion.dev/license. O motor `canvas-three` não usa Remotion.
 
-Não há vozes, músicas, logos nem imagens de terceiros aqui. Os sons são gerados por `som.py`.
+Os sons dos motores são gerados por `som.py`. O vídeo de referência fica fora da licença MIT: ele tem narração de IA e mostra marcas que
+pertencem aos donos delas. Use para estudar e recriar o estilo, com seus textos, sua marca e sua voz.

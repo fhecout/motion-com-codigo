@@ -9,6 +9,19 @@ Entrada: um tema, um roteiro ou uma narração. Saída: MP4 pronto, projeto edit
 
 Se a pasta `motores/` não estiver junto deste arquivo, peça o ZIP completo da skill: sem ela não dá para renderizar.
 
+## Antes de tudo: peça um vídeo de referência
+
+Sempre que a pessoa não mandar um, pergunte: "Tem algum vídeo de referência? Pode ser um reel de que você gostou." O resultado chega
+muito mais perto do que ela imagina. Se ela não tiver, ofereça `exemplos/video-de-referencia.mp4` (51 s, vertical, preto e branco,
+teclas 3D, palavras no ritmo da fala), feito com o motor `canvas-three`.
+
+Com a referência em mãos, não adivinhe: tire um quadro por segundo e olhe.
+```
+mkdir -p output && ffmpeg -i referencia.mp4 -vf "fps=1,scale=216:-1,tile=10x6" -frames:v 1 output/referencia.jpg
+```
+Anote ritmo, passagens, letra, cor e câmera, e só depois escreva o storyboard. O vídeo de exemplo pode ser recriado quase igual,
+trocando tema, textos, números, marca e voz pelos da pessoa. Com vídeo de terceiros, vale a regra das referências lá embaixo.
+
 ## Os 5 passos
 
 ### 1. Meça a voz
@@ -73,4 +86,4 @@ medidos por número, então peça para a pessoa escutar antes de publicar.
 
 ## Outros arquivos
 `INSTALACAO.md` · `referencias/presets.md` · `referencias/transicoes.md` · `referencias/som.md` · `referencias/boas-praticas.md` ·
-`referencias/render.md` · `modelos/storyboard.md` · `modelos/roteiro.md`
+`referencias/render.md` · `modelos/storyboard.md` · `modelos/roteiro.md` · `exemplos/video-de-referencia.mp4`
